@@ -1,0 +1,14 @@
+<div *ngIf="product">
+  <h2>Product Details</h2>
+  <h3>{{ product.name }}</h3>
+  <span>{{ product.price | currency: 'MXN' }}</span>
+  <div [ngSwitch]="product.name">
+    <p *ngSwitchCase="'Webcam'">
+      Product is used for video
+    </p>
+    <p *ngSwitchDefault>
+      Product is for general use
+    </p>
+  </div>
+  <button>Buy Now</button>
+</div>
